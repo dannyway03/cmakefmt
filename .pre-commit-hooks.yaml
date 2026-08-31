@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: Copyright 2026 Puneet Matharu
+#
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+- id: cmakefmt
+  name: cmakefmt
+  description: Check CMake file formatting with cmakefmt
+  entry: cmakefmt --check
+  language: rust
+  types: [cmake]
+
+- id: cmakefmt-fix
+  name: cmakefmt (fix)
+  description: Format CMake files in place with cmakefmt
+  entry: cmakefmt --in-place
+  language: rust
+  types: [cmake]

@@ -1,0 +1,77 @@
+# SPDX-FileCopyrightText: Copyright 2026 Puneet Matharu
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+version = 1
+
+# Starwind UI components — MIT licensed, copied into the project by the Starwind CLI.
+[[annotations]]
+path = ["docs/starwind.config.json", "docs/src/components/starwind/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Copyright Starwind UI contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  ".github/ISSUE_TEMPLATE/*.md",
+  "fuzz/Cargo.toml",
+  "fuzz/Cargo.lock",
+  "fuzz/.gitignore",
+  "fuzz/corpus/parse/*",
+  "fuzz/corpus/format_roundtrip/*",
+  ".github/workflows/*.yml",
+  ".gitignore",
+  "docs/.gitignore",
+  ".pre-commit-config.yaml",
+  "AGENTS.md",
+  "CHANGELOG.md",
+  "CLAUDE.md",
+  "CONTRIBUTING.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "LICENSE",
+  "README.md",
+  "assets/banner.png",
+  "docs/*.md",
+  "docs/logo.png",
+  "docs/astro.config.mjs",
+  "docs/package-lock.json",
+  "docs/package.json",
+  "docs/public/*.png",
+  "docs/public/*.txt",
+  "docs/public/schemas/**",
+  "docs/src/assets/*.png",
+  "docs/src/content.config.ts",
+  "docs/src/content/docs/*.md",
+  "docs/src/content/docs/*.mdx",
+  "packaging/homebrew/README.md",
+  "packaging/nix/README.md",
+  "packaging/nix/cmakefmt.nix",
+  "packaging/scoop/README.md",
+  "packaging/scoop/cmakefmt.json",
+  "packaging/winget/README.md",
+  "packaging/winget/cmakefmt.cmakefmt.yaml",
+  "packaging/winget/cmakefmt.cmakefmt.installer.yaml",
+  "packaging/winget/cmakefmt.cmakefmt.locale.en-US.yaml",
+  "packaging/conda-forge/README.md",
+  "packaging/conda-forge/meta.yaml",
+  "packaging/conda-forge/build.sh",
+  "packaging/conda-forge/bld.bat",
+  "scripts/*.py",
+  "scripts/*.sh",
+  "docs/src/styles/*.css",
+  "docs/tsconfig.json",
+  "tests/README.md",
+  "tests/fixtures/README.md",
+  "tests/fixtures/basic/*.cmake",
+  "tests/fixtures/comments/*.cmake",
+  "tests/fixtures/edge_cases/*.cmake",
+  "tests/fixtures/real_world/manifest.toml",
+  "tests/fixtures/real_world/SOURCES.md",
+  "tests/fixtures/real_world/monorepo_root.cmake",
+  "tests/snapshots/README.md",
+  "demo/*.tape",
+  "docs/public/*.gif",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Copyright 2026 Puneet Matharu"
+SPDX-License-Identifier = "MIT OR Apache-2.0"

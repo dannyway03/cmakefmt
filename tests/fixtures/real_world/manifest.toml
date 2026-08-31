@@ -1,0 +1,176 @@
+# SPDX-FileCopyrightText: Copyright 2026 Puneet Matharu
+#
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+captured_on = "2026-04-19"
+
+[[fixture]]
+name = "abseil"
+relative_path = "abseil/CMakeLists.txt"
+branch = "master"
+commit = "ed2114e8ff2ed30c9d09ff304385410d960ec570"
+source_url = "https://github.com/abseil/abseil-cpp/blob/ed2114e8ff2ed30c9d09ff304385410d960ec570/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/abseil/abseil-cpp/ed2114e8ff2ed30c9d09ff304385410d960ec570/CMakeLists.txt"
+sha256 = "134cad0f7a171c705c3c05175397ed9032608aa6e069718ba3a26b600fc5fa6f"
+
+[[fixture]]
+name = "catch2"
+relative_path = "catch2/CMakeLists.txt"
+branch = "devel"
+commit = "34f4f819470dc64c8090859a6bbf9f57760d7b0a"
+source_url = "https://github.com/catchorg/Catch2/blob/34f4f819470dc64c8090859a6bbf9f57760d7b0a/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/catchorg/Catch2/34f4f819470dc64c8090859a6bbf9f57760d7b0a/CMakeLists.txt"
+sha256 = "198d89358199a12f45ee68abcd496b7def445768d8f4d9e19219cf5cdd091948"
+
+[[fixture]]
+name = "cli11"
+relative_path = "cli11/CMakeLists.txt"
+branch = "main"
+commit = "30d783eb61a2bf83ae29fcde70691eac852a7b7d"
+source_url = "https://github.com/CLIUtils/CLI11/blob/30d783eb61a2bf83ae29fcde70691eac852a7b7d/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/CLIUtils/CLI11/30d783eb61a2bf83ae29fcde70691eac852a7b7d/CMakeLists.txt"
+sha256 = "ba6de200c73a9bed3ea032381f3dd024813ffe0c065e25e53a1b311ec92309c8"
+
+[[fixture]]
+name = "cmake_cmbzip2"
+relative_path = "cmake_cmbzip2/CMakeLists.txt"
+branch = "master"
+commit = "9add46e2fb71474128971be028495f8b11b757ce"
+source_url = "https://github.com/Kitware/CMake/blob/9add46e2fb71474128971be028495f8b11b757ce/Utilities/cmbzip2/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/Kitware/CMake/9add46e2fb71474128971be028495f8b11b757ce/Utilities/cmbzip2/CMakeLists.txt"
+sha256 = "c4f7269284796e496467fd4abe772e17791185b12f7864fd1abeca7a1f84c3ba"
+
+[[fixture]]
+name = "googletest"
+relative_path = "googletest/CMakeLists.txt"
+branch = "main"
+commit = "d72f9c8aea6817cdf1ca0ac10887f328de7f3da2"
+source_url = "https://github.com/google/googletest/blob/d72f9c8aea6817cdf1ca0ac10887f328de7f3da2/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/google/googletest/d72f9c8aea6817cdf1ca0ac10887f328de7f3da2/CMakeLists.txt"
+sha256 = "62e3c7a967a01c0b1a37b1193538caae1d40d7553e7249a43a75d7afedfcf0c4"
+
+[[fixture]]
+name = "ggml"
+relative_path = "ggml/CMakeLists.txt"
+branch = "master"
+commit = "49f84a924f6ea4fc2ef73dbbd8cc4d734b54bd6d"
+source_url = "https://github.com/ggml-org/ggml/blob/49f84a924f6ea4fc2ef73dbbd8cc4d734b54bd6d/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/ggml-org/ggml/49f84a924f6ea4fc2ef73dbbd8cc4d734b54bd6d/CMakeLists.txt"
+sha256 = "77f23adf2aa1106c4cfe848ad9acbc9b435609f7619404af29ed30cf9748f19b"
+
+[[fixture]]
+name = "llama_cpp"
+relative_path = "llama_cpp/CMakeLists.txt"
+branch = "master"
+commit = "c08d28d08871715fd68accffaeeb76ddcaede658"
+source_url = "https://github.com/ggml-org/llama.cpp/blob/c08d28d08871715fd68accffaeeb76ddcaede658/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/ggml-org/llama.cpp/c08d28d08871715fd68accffaeeb76ddcaede658/CMakeLists.txt"
+sha256 = "fc4a9d9e5cc32ddd43cbc6a09061719d880fed71e8fb8a45234dd06f0ff2c580"
+
+[[fixture]]
+name = "llvm_tablegen"
+relative_path = "llvm_tablegen/CMakeLists.txt"
+branch = "main"
+commit = "199ac48f7373ffb527c84429eacdac9ab68f82ef"
+source_url = "https://github.com/llvm/llvm-project/blob/199ac48f7373ffb527c84429eacdac9ab68f82ef/llvm/utils/TableGen/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/llvm/llvm-project/199ac48f7373ffb527c84429eacdac9ab68f82ef/llvm/utils/TableGen/CMakeLists.txt"
+sha256 = "6990ef0d0fccb6850c785bb5fb87334a06440c5adaade9a494f21957989894ea"
+
+[[fixture]]
+name = "nlohmann_json"
+relative_path = "nlohmann_json/CMakeLists.txt"
+branch = "develop"
+commit = "9a737481aed085fd289f82dff1fa8c3c66627a7e"
+source_url = "https://github.com/nlohmann/json/blob/9a737481aed085fd289f82dff1fa8c3c66627a7e/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/nlohmann/json/9a737481aed085fd289f82dff1fa8c3c66627a7e/CMakeLists.txt"
+sha256 = "2fe5d9852d1849577370087c3cb1f869e10cf1954cf55934760a66a5792d3c1c"
+
+[[fixture]]
+name = "mariadb_server"
+relative_path = "mariadb_server/CMakeLists.txt"
+branch = "main"
+commit = "9fc925d77163f1d63e21a65654b0f59678abf08d"
+source_url = "https://github.com/MariaDB/server/blob/9fc925d77163f1d63e21a65654b0f59678abf08d/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/MariaDB/server/9fc925d77163f1d63e21a65654b0f59678abf08d/CMakeLists.txt"
+sha256 = "7b390c37d19721cb2cd13975bc3f83c5608d24635d6d527bd318e1edb2c6e677"
+
+[[fixture]]
+name = "opencv_flann"
+relative_path = "opencv_flann/CMakeLists.txt"
+branch = "4.x"
+commit = "9eb887d02d43ca3e95cd60ed259404b14d13064e"
+source_url = "https://github.com/opencv/opencv/blob/9eb887d02d43ca3e95cd60ed259404b14d13064e/modules/flann/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/opencv/opencv/9eb887d02d43ca3e95cd60ed259404b14d13064e/modules/flann/CMakeLists.txt"
+sha256 = "4518f02a30bef1d5554fb54f929649986478258336fa89f77425f37a8c5f0fee"
+
+[[fixture]]
+name = "protobuf"
+relative_path = "protobuf/CMakeLists.txt"
+branch = "main"
+commit = "109fde41db66fdf24763a7a429d1e0dc80459f1d"
+source_url = "https://github.com/protocolbuffers/protobuf/blob/109fde41db66fdf24763a7a429d1e0dc80459f1d/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/protocolbuffers/protobuf/109fde41db66fdf24763a7a429d1e0dc80459f1d/CMakeLists.txt"
+sha256 = "4fd67462e14226a4bf59dd11ff1823d416666d7093b5c2eaac28707fe7e5d0a5"
+
+[[fixture]]
+name = "spdlog"
+relative_path = "spdlog/CMakeLists.txt"
+branch = "v1.x"
+commit = "3c61b051d2144d9c54c1eab7ab41788fa0c0a0cf"
+source_url = "https://github.com/gabime/spdlog/blob/3c61b051d2144d9c54c1eab7ab41788fa0c0a0cf/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/gabime/spdlog/3c61b051d2144d9c54c1eab7ab41788fa0c0a0cf/CMakeLists.txt"
+sha256 = "1e69697148340a9875e2d9f410bdd978eb8dd4f725cd00ea8108397e5990059b"
+
+[[fixture]]
+name = "qtbase_network"
+relative_path = "qtbase_network/CMakeLists.txt"
+branch = "dev"
+commit = "e72d6e46282e476290e657a434ceeeaea40625f7"
+source_url = "https://github.com/qt/qtbase/blob/e72d6e46282e476290e657a434ceeeaea40625f7/src/network/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/qt/qtbase/e72d6e46282e476290e657a434ceeeaea40625f7/src/network/CMakeLists.txt"
+sha256 = "d00fa8dbc6baf6c7de89cafdf3f447cc864a2d538dc95f312c8a080725b65c85"
+
+[[fixture]]
+name = "xnnpack"
+relative_path = "xnnpack/CMakeLists.txt"
+branch = "master"
+commit = "538ac8ffc5b31d163648bf9c6954e978a69337ee"
+source_url = "https://github.com/google/XNNPACK/blob/538ac8ffc5b31d163648bf9c6954e978a69337ee/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/google/XNNPACK/538ac8ffc5b31d163648bf9c6954e978a69337ee/CMakeLists.txt"
+sha256 = "9e4d944fbacf0e5160872d57417fb6ab763073c809647fdd48a1054826e081fb"
+
+[[fixture]]
+name = "opencv_root"
+relative_path = "opencv_root/CMakeLists.txt"
+branch = "4.x"
+commit = "934c0716d2cbbc0a5e7df56e64fedf0e57b0372e"
+source_url = "https://github.com/opencv/opencv/blob/934c0716d2cbbc0a5e7df56e64fedf0e57b0372e/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/opencv/opencv/934c0716d2cbbc0a5e7df56e64fedf0e57b0372e/CMakeLists.txt"
+sha256 = "cbdc977f3fd744612d631efe2bc02ae0c2c7945b462b36fd73132f88f4513023"
+
+[[fixture]]
+name = "blender_root"
+relative_path = "blender_root/CMakeLists.txt"
+branch = "main"
+commit = "7bf4a314211c47a0326f0fb7c07db5cae5f65916"
+source_url = "https://github.com/blender/blender/blob/7bf4a314211c47a0326f0fb7c07db5cae5f65916/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/blender/blender/7bf4a314211c47a0326f0fb7c07db5cae5f65916/CMakeLists.txt"
+sha256 = "db3197c42750dc2e73d97c963b229804f9436ceaea2224f430d78ebaa442e51d"
+
+[[fixture]]
+name = "llvm_libc_math"
+relative_path = "llvm_libc_math/CMakeLists.txt"
+branch = "main"
+commit = "ca867c7d9450b3e72157433585bb858468a308d6"
+source_url = "https://github.com/llvm/llvm-project/blob/ca867c7d9450b3e72157433585bb858468a308d6/libc/test/src/math/smoke/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/llvm/llvm-project/ca867c7d9450b3e72157433585bb858468a308d6/libc/test/src/math/smoke/CMakeLists.txt"
+sha256 = "40507a10829524d437ca2d71990cfe26c4b16473a8564727780bf9089505d71f"
+
+[[fixture]]
+name = "grpc_root"
+relative_path = "grpc_root/CMakeLists.txt"
+branch = "master"
+commit = "b72fb2894a0ae30f95206bfc283ae9dc350172d8"
+source_url = "https://github.com/grpc/grpc/blob/b72fb2894a0ae30f95206bfc283ae9dc350172d8/CMakeLists.txt"
+raw_url = "https://raw.githubusercontent.com/grpc/grpc/b72fb2894a0ae30f95206bfc283ae9dc350172d8/CMakeLists.txt"
+sha256 = "a39f6c19b75e117937f23c2737567f901a79735fd24bc381c36c03c53cfffb63"

@@ -1,0 +1,130 @@
+---
+title: A fast, correct CMake formatter
+description: Format CMakeLists.txt files automatically — Rust-powered, idempotent, drop-in replacement for cmake-format that runs 100×–2,800× faster.
+template: splash
+head:
+  - tag: script
+    attrs:
+      type: application/ld+json
+    content: |
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "cmakefmt",
+        "description": "A fast, correct CMake formatter built in Rust. Idempotent, safe, and drop-in compatible with cmake-format workflows.",
+        "url": "https://cmakefmt.dev/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "softwareVersion": "1.6.0",
+        "license": "https://opensource.org/license/mit",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Puneet Matharu"
+        },
+        "codeRepository": "https://github.com/cmakefmt/cmakefmt",
+        "programmingLanguage": "Rust"
+      }
+hero:
+  title: cmakefmt
+  tagline: >-
+    Automatically format your CMake files — consistent style, zero manual effort.
+    <br><span style="font-size: 0.9rem; font-style: italic; opacity: 0.7;"><code>cmake-format</code>, reimagined.</span>
+  actions:
+    - text: Documentation
+      link: /getting-started/
+      icon: right-arrow
+      variant: primary
+    - text: Try in Playground
+      link: /playground/
+      variant: secondary
+      icon: pencil
+    - text: View on GitHub
+      link: https://github.com/cmakefmt/cmakefmt
+      icon: github
+      variant: secondary
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import BenchmarkComparisonChart from '../../components/BenchmarkComparisonChart.astro';
+import DotGrid from '../../components/DotGrid.astro';
+import FormatMagicShowcase from '../../components/FormatMagicShowcase.astro';
+import HeroReveal from '../../components/HeroReveal.astro';
+import SpeedCounter from '../../components/SpeedCounter.astro';
+import InstallCmd from '../../components/InstallCmd.astro';
+import ScrollReveal from '../../components/ScrollReveal.astro';
+import WhyCmakefmt from '../../components/WhyCmakefmt.astro';
+
+<DotGrid />
+<HeroReveal />
+<ScrollReveal />
+
+## Why `cmakefmt`?
+
+<WhyCmakefmt />
+
+## Quick Start
+
+<div style="margin-top: 1.75rem"></div>
+
+<InstallCmd label="macOS" cmd="brew install cmakefmt/cmakefmt/cmakefmt" />
+<InstallCmd label="Cargo" cmd="cargo install cmakefmt-rust" />
+<InstallCmd label="pip" cmd="pip install cmakefmt" />
+
+Or download a pre-built binary from [GitHub Releases](https://github.com/cmakefmt/cmakefmt/releases/latest).
+
+Then — just point it at your project. It discovers all CMake files
+recursively and formats them in parallel:
+
+```bash
+cmakefmt config init               # generate a starter .cmakefmt.yaml
+cmakefmt --check .                 # dry-run: just show which files would change
+cmakefmt .                         # dry-run: preview formatted output; changed lines shown in blue
+cmakefmt --diff .                  # dry-run: view a unified diff of what would change (like `git diff`)
+cmakefmt --in-place .              # apply formatting across the whole project
+cmakefmt --staged --check          # use in pre-commit hooks
+cmakefmt --path-regex 'src/.*' .   # format CMake files only under src/
+```
+
+## Before and After
+
+<FormatMagicShowcase />
+
+## Performance
+
+<SpeedCounter target={104} label="geometric-mean speedup over cmake-format across 11 real-world fixtures. On a 282-file repository: ~997× faster sequentially, ~2,853× faster with --parallel." />
+
+<BenchmarkComparisonChart />
+
+See [Performance](/performance/) for the full methodology and benchmark environment.
+
+<div class="not-content alert alert-info alert-outline" style="justify-content: center; text-align: center; font-size: 1.0625rem; margin: 2rem 0;">
+  Want to try it without installing? <a href="/playground/" style="font-weight: 600; text-decoration: underline; color: var(--sl-color-text-accent);">Open the Playground →</a>
+</div>
+
+## Where to Go Next
+
+<p class="reading-path-heading">New to cmakefmt?</p>
+
+<CardGrid>
+  <LinkCard title="Getting Started" href="/getting-started/" description="Install and run your first format in under a minute." />
+  <LinkCard title="Formatting Cookbook" href="/cookbook/" description="Common formatting goals with before/after examples." />
+</CardGrid>
+
+<p class="reading-path-heading">Migrating from cmake-format?</p>
+
+<CardGrid>
+  <LinkCard title="Migration Guide" href="/migration/" description="Switch from cmake-format with one command." />
+  <LinkCard title="CLI Reference" href="/cli/" description="Every flag, every output mode, every exit code." />
+</CardGrid>
+
+<p class="reading-path-heading">Embedding cmakefmt as a library?</p>
+
+<CardGrid>
+  <LinkCard title="Library API" href="/api/" description="format_source and friends, with full Rust code examples." />
+  <LinkCard title="Architecture" href="/architecture/" description="How the parser, registry, and formatter pipeline works." />
+</CardGrid>
