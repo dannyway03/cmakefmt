@@ -693,6 +693,8 @@ fn format_command_vertical(
                 let header = apply_case(cmd_config.keyword_case(), header_raw);
                 let cur_len = output.lines().last().map_or(0, |l| l.len());
                 if cur_len + 1 + header.len() <= cmd_config.line_width() {
+                    // Arguments of the inlined keyword align at paren_indent (same column
+                    // as the first positional arg), not at paren_indent + indent_str().
                     let kw_nested = format!("{paren_indent}{}", cmd_config.indent_str());
                     output.push(' ');
                     output.push_str(&header);
@@ -706,14 +708,14 @@ fn format_command_vertical(
                                     &mut output,
                                     &kw_section.arguments,
                                     spec,
-                                    &kw_nested,
+                                    &paren_indent,
                                     ctx,
                                 );
                             } else {
                                 write_vertical_arguments(
                                     &mut output,
                                     &kw_section.arguments,
-                                    &kw_nested,
+                                    &paren_indent,
                                     ctx.config(),
                                     ctx.patterns,
                                 );
@@ -722,7 +724,7 @@ fn format_command_vertical(
                             write_packed_arguments(
                                 &mut output,
                                 &kw_section.arguments,
-                                &kw_nested,
+                                &paren_indent,
                                 ctx,
                             );
                         }
