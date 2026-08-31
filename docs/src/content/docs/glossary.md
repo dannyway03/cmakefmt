@@ -51,7 +51,7 @@ options, CLI output, and parse tree dumps.
 - **semantic verification** — A safety check that re-parses formatted output and compares it to the original AST (ignoring comments) to ensure formatting never changes the meaning of the file.
 - **sortable** — A property a command spec attaches to a keyword section to opt that section in to argument sorting under `format.enable_sort`. Example: `target_sources` source lists are commonly marked sortable so they stay alphabetical.
 - **trailing comment** — A comment after the closing `)` on the same line: `set(FOO bar) # trailing`. Long trailing comments are reflowed with continuation lines aligned to the `#`.
-- **wrap_after_first_arg** — A layout hint that keeps the first positional argument on the command line when wrapping. Enabled by default for `set()` so the variable name stays on the `set(` line.
+- **wrap_after_first_arg** — A layout hint that keeps the first positional argument on the command line when wrapping. When the first positional section contains a single argument, also keeps the first keyword header (`PUBLIC`, `PRIVATE`, `SHARED`, …) on that same line. Enabled by default for `set()` so the variable name stays on the `set(` line.
 
 ## Parse Tree Node Types
 
